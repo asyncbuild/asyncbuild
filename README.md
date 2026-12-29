@@ -22,7 +22,7 @@ I work with TypeScript, Node.js, Python, and SQL. I enjoy building APIs, working
 | Fly.io | [Vite dev script detection](https://github.com/fly-apps/dockerfile-node/pull/182) | Awaiting review |
 | Element Web | [Preserve ordered list numbering on paste](https://github.com/element-hq/element-web/pull/36420) | Awaiting review |
 | Canonical cloud-init | [Type annotations for resolv_conf tests](https://github.com/canonical/cloud-init/pull/7443) | Awaiting review |
-| Pollinations | [Chat response API contract investigation](https://github.com/pollinations/gsoc/issues/3) | Discussion |
+
 
 ## Connect
 
